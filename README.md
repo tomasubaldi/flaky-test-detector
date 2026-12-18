@@ -7,8 +7,7 @@ Flaky and order-dependent tests are one of the main reasons CI turns untrustwort
 the same problem makes a grader unreliable when it is used to score agent output. I wanted a
 tool that separates the two causes instead of just saying "it failed once".
 
-> **Honest scope.** A learning project, drafted with AI assistance (Claude) and reviewed by me.
-> It is small on purpose and has only been tried on the example suite in `examples/` and on
+> **Honest scope.** A learning project. It is small on purpose and has only been tried on the example suite in `examples/` and on
 > its own tests. It does not replace `pytest-randomly` or `pytest-rerunfailures`; it is a
 > way to explore the idea.
 

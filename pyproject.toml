@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flaky-test-detector"
+version = "0.1.0"
+description = "Run a pytest suite repeatedly, also in shuffled order, and report flaky and order-dependent tests."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pytest"]
+
+[project.scripts]
+flakefinder = "flakefinder.__main__:main"
+
+[tool.setuptools]
+packages = ["flakefinder"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
